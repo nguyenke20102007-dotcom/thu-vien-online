@@ -1,0 +1,327 @@
+
+:root{
+  --blue:#2563eb;
+  --ink:#173f76;
+  --muted:#718096;
+  --soft:#eef6ff;
+  --line:#dfe7f2;
+  --green:#198754;
+  --white:#fff;
+  --shadow:0 10px 30px rgba(23,63,118,.08);
+}
+
+html{scroll-behavior:auto}
+body{
+  margin:0;
+  background:#f7faff;
+  color:#26364b;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:14px;
+}
+img{max-width:100%;display:block}
+a{text-decoration:none}
+button,input,select{font-family:inherit}
+
+.navbar{
+  background:#fff;
+  border-bottom:1px solid var(--line);
+}
+.brand-mark{
+  width:36px;
+  height:36px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--blue);
+  color:#fff;
+  border-radius:9px;
+  font-size:18px;
+}
+.brand-name{
+  font-weight:900;
+  color:var(--ink);
+  line-height:1;
+}
+.brand-name small{
+  display:block;
+  margin-top:5px;
+  color:var(--muted);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:.02em;
+}
+.navbar .nav-link{
+  font-size:12px;
+  font-weight:700;
+  color:#64748b;
+  padding:.65rem .8rem;
+  cursor:default;
+}
+.navbar .nav-link:hover{color:var(--blue)}
+.navbar-toggler{border-color:var(--line)}
+.navbar-toggler:focus{box-shadow:0 0 0 .2rem rgba(37,99,235,.12)}
+
+.section{padding:58px 0}
+.section-title{
+  font-size:25px;
+  font-weight:900;
+  color:var(--ink);
+}
+.section-sub{
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.65;
+}
+.eyebrow{
+  color:var(--blue);
+  font-size:10px;
+  font-weight:900;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.hero{
+  background:linear-gradient(100deg,#eaf3ff,#f3f8ff);
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:40px;
+  font-weight:900;
+  line-height:1.1;
+  color:var(--ink);
+  margin-bottom:14px;
+}
+.hero p{
+  color:#708098;
+  font-size:13px;
+  max-width:570px;
+  line-height:1.7;
+}
+.hero .form-control{
+  min-height:44px;
+  border-color:#d9e3ef;
+  font-size:12px;
+}
+.hero .btn-primary{min-height:44px}
+.hero-books{
+  height:270px;
+  position:relative;
+}
+.hero-books img{
+  position:absolute;
+  width:145px;
+  height:195px;
+  object-fit:cover;
+  border-radius:8px;
+  box-shadow:0 14px 28px rgba(23,63,118,.18);
+  border:5px solid #fff;
+}
+.hero-books .one{left:2%;top:35px;transform:rotate(-8deg)}
+.hero-books .two{left:31%;top:5px;z-index:2;transform:rotate(1deg)}
+.hero-books .three{right:2%;top:38px;transform:rotate(8deg)}
+
+.category,
+.book-card,
+.detail-panel,
+.loans-panel,
+.stat,
+.notice{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:11px;
+  box-shadow:0 5px 18px rgba(23,63,118,.04);
+}
+.book-card{
+  overflow:hidden;
+  min-height:100%;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.book-card:hover{
+  transform:translateY(-3px);
+  box-shadow:var(--shadow);
+}
+.book-cover{
+  flex:0 0 auto;
+  object-fit:cover;
+  border-radius:8px;
+}
+.book-info{
+  min-width:0;
+  padding:9px 10px;
+}
+.book-info h3{
+  margin:4px 0;
+  color:var(--ink);
+  font-size:16px;
+  font-weight:900;
+  line-height:1.25;
+}
+.book-info p{
+  margin:0 0 7px;
+  color:var(--muted);
+  font-size:11px;
+}
+.availability{
+  color:var(--green);
+  font-size:10px;
+  font-weight:800;
+}
+.category strong{
+  display:block;
+  color:var(--ink);
+  font-size:12px;
+}
+.category span{
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  margin-top:3px;
+}
+
+.bg-light-subtle{
+  background:#f4f8fd!important;
+}
+
+.form-control,
+.form-select{
+  border-color:#d9e3ef;
+  color:#26364b;
+  font-size:12px;
+  border-radius:8px;
+}
+.form-control:focus,
+.form-select:focus{
+  border-color:#8fb5f5;
+  box-shadow:0 0 0 .2rem rgba(37,99,235,.1);
+}
+
+.btn-primary{
+  background:var(--blue);
+  border-color:var(--blue);
+  font-size:12px;
+  font-weight:800;
+  border-radius:8px;
+}
+.btn-primary:hover{
+  background:#1d4ed8;
+  border-color:#1d4ed8;
+}
+.btn-light{
+  border:1px solid var(--line);
+  color:#52627a;
+  font-size:12px;
+  font-weight:700;
+}
+
+.detail-cover{
+  background:#f7faff;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:18px;
+  text-align:center;
+}
+.detail-cover img{
+  width:100%;
+  max-width:310px;
+  height:390px;
+  margin:auto;
+  object-fit:cover;
+  border-radius:8px;
+  box-shadow:0 10px 25px rgba(23,63,118,.12);
+}
+.status{
+  display:inline-block;
+  background:#e9f9ef;
+  color:#198754;
+  border-radius:7px;
+  padding:8px 12px;
+  font-size:11px;
+  font-weight:800;
+}
+.notice{
+  background:#eef6ff;
+  color:#54708f;
+  padding:15px;
+  font-size:11px;
+}
+.notice strong{color:var(--ink)}
+
+.stat{
+  padding:15px;
+}
+.stat small{
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  line-height:1.5;
+}
+.stat strong{
+  display:block;
+  color:var(--ink);
+  font-size:27px;
+  line-height:1.2;
+  margin:5px 0;
+}
+
+.table-wrap{overflow-x:auto}
+.library-table{
+  min-width:700px;
+  margin:0;
+  font-size:11px;
+}
+.library-table th{
+  background:#edf5ff;
+  color:#55708e;
+  font-size:10px;
+  font-weight:800;
+  white-space:nowrap;
+}
+.library-table td{
+  color:#718096;
+  vertical-align:middle;
+}
+.badge-soft{
+  display:inline-block;
+  background:#eef6ff;
+  color:#2563eb;
+  border-radius:7px;
+  padding:7px 9px;
+  font-size:10px;
+  font-weight:800;
+}
+.badge-green{
+  display:inline-block;
+  background:#e9f9ef;
+  color:#198754;
+  border-radius:7px;
+  padding:7px 9px;
+  font-size:10px;
+  font-weight:800;
+}
+
+footer{
+  background:#fff;
+  border-top:1px solid var(--line);
+}
+
+@media(max-width:991px){
+  .hero h1{font-size:32px}
+  .hero-books{display:none}
+  .navbar .nav-link{padding:.5rem 0}
+}
+
+@media(max-width:576px){
+  .section{padding:40px 0}
+  .hero{padding:24px!important}
+  .hero h1{font-size:28px}
+  .hero .input-group{display:block!important}
+  .hero .input-group .form-control,
+  .hero .input-group .btn{width:100%;border-radius:8px!important}
+  .hero .input-group .btn{margin-top:8px}
+  .section-title{font-size:21px}
+  .book-card .book-cover{width:92px!important;height:125px!important}
+  .book-info h3{font-size:14px}
+  .detail-cover img{height:330px}
+}
